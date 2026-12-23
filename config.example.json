@@ -1,0 +1,38 @@
+{
+  "botName": "小猫",
+  "scope": "group:YOUR_GROUP_ID",
+  "backendUrl": "http://127.0.0.1:8787/api/external-chat",
+  "bridgeTokenFile": "./credentials/bridge-token",
+  "auditLogPath": "./logs/conversations.jsonl",
+  "ttsCommand": [5, 1],
+  "wakeUpCommand": [5, 3],
+  "pauseCommand": [3, 2],
+  "preemptText": "，",
+  "autoWakeUp": true,
+  "wakeUpDelayMs": 450,
+  "exitSpeakDelayMs": 350,
+  "pollIdleMs": 650,
+  "pollActiveMs": 350,
+  "idleTimeoutMs": 240000,
+  "maxTotalChars": 140,
+  "maxChunkChars": 80,
+  "echoWindowMs": 6000,
+  "goodbyeText": "好哒，我先回去歇着啦，有事再喊召唤小猫",
+  "speakers": [
+    {
+      "role": "master",
+      "id": "USER_ID_1",
+      "displayName": "Master",
+      "spokenName": "主人",
+      "aliases": ["主人", "爸爸"]
+    },
+    {
+      "role": "family_2",
+      "id": "USER_ID_2",
+      "displayName": "Family2",
+      "spokenName": "妈咪",
+      "aliases": ["妈咪", "妈妈"]
+    }
+  ],
+  "voiceprintNicknameMap": {}
+}

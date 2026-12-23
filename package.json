@@ -1,0 +1,28 @@
+{
+  "name": "xiaoai-lx06-bridge",
+  "version": "1.0.0",
+  "description": "Zero-flash cloud bridge & Agent Skill connecting Xiaomi XiaoAi Speaker Pro (LX06) to custom LLM / AI companion backends.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs",
+    "probe": "node scripts/probe-lx06.mjs"
+  },
+  "keywords": [
+    "xiaoai",
+    "lx06",
+    "xiaomi",
+    "miot",
+    "mina",
+    "llm",
+    "agent-skill",
+    "voice-assistant"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "mi-service-lite": "^1.0.0"
+  }
+}

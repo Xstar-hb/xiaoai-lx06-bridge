@@ -1,0 +1,12 @@
+node_modules/
+credentials/
+logs/
+config.json
+.mi.json
+mi-auth.json
+bridge-token
+*.log
+*.jsonl
+*.bak
+.env
+.DS_Store

@@ -1,0 +1,17 @@
+[Unit]
+Description=XiaoAi LX06 Cloud LLM Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/xiaoai-lx06-bridge/credentials
+ExecStart=/usr/bin/node /opt/xiaoai-lx06-bridge/src/index.mjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+Environment=NODE_ENV=production
+Environment=XIAOAI_BRIDGE_CONFIG=/opt/xiaoai-lx06-bridge/config.json
+
+[Install]
+WantedBy=multi-user.target
